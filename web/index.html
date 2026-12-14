@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Anime Review Studio</title>
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text y='26' font-size='26'>🌸</text></svg>" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">花</div>
+        <div>
+          <h1>Review Studio</h1>
+          <p id="brand-sub">loading library…</p>
+        </div>
+      </div>
+
+      <nav class="nav" id="nav">
+        <button class="nav-item active" data-tab="library"><span>Library</span><span class="dot"></span></button>
+        <button class="nav-item" data-tab="builder"><span>New review</span></button>
+        <button class="nav-item" data-tab="explore"><span>Explore</span></button>
+        <button class="nav-item" data-tab="renamer"><span>Renamer</span></button>
+        <button class="nav-item" data-tab="templates"><span>Templates</span></button>
+      </nav>
+
+      <div class="sidebar-list" id="sidebar-list"></div>
+
+      <div class="sidebar-foot">
+        <span id="lib-count">—</span>
+        <button class="ghost small" id="reimport" title="Read Anime.txt again">Re-import</button>
+      </div>
+    </aside>
+
+    <main class="main" id="main"></main>
+  </div>
+
+  <div class="toast" id="toast"></div>
+  <script src="/app.js"></script>
+</body>
+</html>

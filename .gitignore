@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+data/library.json
+data/library.tmp
+.venv/
+shots/
+*.zip

@@ -1,0 +1,172 @@
+{
+ "Angel Beats!": {
+  "- Season 1": {
+   "Worldbuilding": "\u001b[38;2;255;77;98m",
+   "Humour": "\u001b[38;2;255;250;102m",
+   "Non-Plot": "\u001b[38;2;255;250;102m",
+   "Characters": "\u001b[38;2;255;250;102m",
+   "Dialogue": "\u001b[38;2;125;206;217m"
+  }
+ },
+ "Akashic Records of Bastard Magic Instructor": {
+  "- Season 1": {
+   "Main": "\u001b[38;2;211;44;31m",
+   "Story / Plot": "\u001b[38;2;255;129;119m",
+   "Characters": "\u001b[38;2;255;129;119m",
+   "Humour": "\u001b[38;2;255;250;102m"
+  }
+ },
+ "BlueLock": {
+  "- Season 1": {
+   "Main": "\u001b[38;2;255;129;119m",
+   "Characters": "\u001b[38;2;255;129;119m",
+   "Dialogue": "\u001b[38;2;255;129;119m"
+  },
+  "- Season 2": {
+   "Visuals": "\u001b[38;2;123;109;216m"
+  }
+ },
+ "Daily Lives": {
+  "- Season 1": {
+   "Main": "\u001b[38;2;255;250;102m"
+  }
+ },
+ "Dandadan": {
+  "- Season 1": {
+   "Main": "\u001b[38;2;255;129;119m",
+   "Fan-service": "\u001b[38;2;255;129;119m",
+   "Humour": "\u001b[38;2;255;129;119m"
+  }
+ },
+ "Heaven's Design Team": {
+  "- Season 1": {
+   "Humour": "\u001b[38;2;255;250;102m",
+   "Characters": "\u001b[38;2;255;250;102m",
+   "Enjoyment": "\u001b[38;2;255;250;102m"
+  }
+ },
+ "The Wrong Way to Use Healing Magic": {
+  "- Season 1": {
+   "Main": "\u001b[38;2;255;129;119m",
+   "Visuals": "\u001b[38;2;255;250;102m"
+  }
+ },
+ "In/Spectre": {
+  "- Season 1": {
+   "Story / Plot": "\u001b[38;2;255;129;119m"
+  }
+ },
+ "Mato Seihei no Slave": {
+  "- Season 1": {
+   "Fan-service": "\u001b[38;2;255;129;119m"
+  }
+ },
+ "Metallic Rouge": {
+  "- Season 1": {
+   "Humour": "\u001b[38;2;255;129;119m",
+   "Fan-service": "\u001b[38;2;255;129;119m",
+   "Worldbuilding": "\u001b[38;2;255;129;119m",
+   "Main": "\u001b[38;2;123;109;216m",
+   "Enjoyment": "\u001b[38;2;123;109;216m"
+  }
+ },
+ "Next Senki Ehrgeiz": {
+  "- Season 1": {
+   "Worldbuilding": "\u001b[38;2;255;129;119m",
+   "Visuals": "\u001b[38;2;123;109;216m",
+   "Enjoyment": "\u001b[38;2;2;188;63m"
+  }
+ },
+ "Nabari no Ou": {
+  "- Season 1": {
+   "Worldbuilding": "\u001b[38;2;255;129;119m",
+   "Dialogue": "\u001b[38;2;255;250;102m",
+   "Visuals": "\u001b[38;2;123;109;216m",
+   "Story / Plot": "\u001b[38;2;2;188;63m"
+  }
+ },
+ "I May Be A Guild Receptionist... [DROPPED]": {
+  "- Season 1": {
+   "Main": "\u001b[38;2;255;129;119m",
+   "Story / Plot": "\u001b[38;2;255;129;119m",
+   "Fan-service": "\u001b[38;2;255;129;119m",
+   "Characters": "\u001b[38;2;255;129;119m"
+  }
+ },
+ "Spice and Wolf": {
+  "- Season 1": {
+   "Worldbuilding": "\u001b[38;2;123;109;216m",
+   "Main": "\u001b[38;2;2;188;63m",
+   "Humour": "\u001b[38;2;2;188;63m"
+  },
+  "- Season 2": {
+   "Non-Plot": "\u001b[38;2;255;129;119m",
+   "Visuals": "\u001b[38;2;123;109;216m"
+  },
+  "- Season 3": {
+   "Enjoyment": "\u001b[38;2;123;109;216m",
+   "Humour": "\u001b[38;2;255;250;102m",
+   "Visuals": "\u001b[38;2;255;250;102m"
+  }
+ },
+ "Takt op.Destiny": {
+  "- Season 1": {
+   "Main": "\u001b[38;2;255;129;119m",
+   "Enjoyment": "\u001b[38;2;255;129;119m",
+   "Non-Plot": "\u001b[38;2;255;129;119m"
+  }
+ },
+ "The Melancholy of Haruhi Suzumiya": {
+  "- Season 1": {
+   "Characters": "\u001b[38;2;255;250;102m",
+   "Story / Plot": "\u001b[38;2;2;188;63m"
+  },
+  "- Season 2": {
+   "Non-Plot": "\u001b[38;2;255;129;119m",
+   "Characters": "\u001b[38;2;255;250;102m",
+   "Story / Plot": "\u001b[38;2;2;188;63m"
+  },
+  "- Movie 1": {
+   "Visuals": "\u001b[38;2;123;109;216m",
+   "Fan-service": "\u001b[38;2;255;129;119m",
+   "Story / Plot": "\u001b[38;2;2;188;63m"
+  }
+ },
+ "Vampire Dies In No Time": {
+  "- Season 1": {
+   "Enjoyment": "\u001b[38;2;255;250;102m",
+   "Main": "\u001b[38;2;255;250;102m",
+   "Humour": "\u001b[38;2;255;250;102m",
+   "Dialogue": "\u001b[38;2;125;206;217m"
+  }
+ },
+ "Vatican Miracle Examiners": {
+  "- Season 1": {
+   "Non-Plot": "\u001b[38;2;255;129;119m",
+   "Humour": "\u001b[38;2;255;250;102m",
+   "Main": "\u001b[38;2;255;129;119m",
+   "Story / Plot": "\u001b[38;2;255;129;119m",
+   "Characters": "\u001b[38;2;255;129;119m"
+  }
+ },
+ "Wistoria: Wand and Sword": {
+  "- Season 1": {
+   "Visuals": "\u001b[38;2;255;129;119m",
+   "Worldbuilding": "\u001b[38;2;255;129;119m",
+   "Main": "\u001b[38;2;255;129;119m",
+   "Story / Plot": "\u001b[38;2;255;129;119m",
+   "Non-Plot": "\u001b[38;2;255;129;119m",
+   "Characters": "\u001b[38;2;211;34;72m",
+   "Dialogue": "\u001b[38;2;255;129;119m"
+  }
+ },
+ "Isekai Shikkaku [DROPPED]": {
+  "- Season 1": {
+   "Characters": "\u001b[38;2;255;129;119m",
+   "Main": "\u001b[38;2;255;250;102m",
+   "Humour": "\u001b[38;2;255;107;10m",
+   "Dialogue": "\u001b[38;2;255;250;102m",
+   "Enjoyment": "\u001b[38;2;255;250;102m"
+  }
+ }
+}
